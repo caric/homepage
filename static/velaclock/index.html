@@ -51,7 +51,8 @@
   </main>
   <script type="module" src="js/app.js"></script>
   <script>
-    if ('serviceWorker' in navigator) {
+    // Tauri bundles the app files itself, so no service worker is needed there.
+    if ('serviceWorker' in navigator && !window.__TAURI_INTERNALS__) {
       window.addEventListener('load', () => navigator.serviceWorker.register('sw.js'));
     }
   </script>
