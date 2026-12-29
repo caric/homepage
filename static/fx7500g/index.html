@@ -9,7 +9,8 @@
   <link rel="manifest" href="manifest.json">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    /* manipulation: no double-tap zoom anywhere on the page; pinch still works */
+    * { box-sizing: border-box; margin: 0; padding: 0; touch-action: manipulation; }
 
     html, body {
       height: 100%;
@@ -41,6 +42,7 @@
       box-shadow: 0 4px 24px rgba(0,0,0,.6);
       user-select: none;
       -webkit-user-select: none;
+      -webkit-touch-callout: none;
     }
 
     #toolbar {
